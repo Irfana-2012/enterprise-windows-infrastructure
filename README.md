@@ -173,7 +173,7 @@ Created:
 
 
 <img width="1024" height="768" alt="AD-DS" src="https://github.com/user-attachments/assets/72a4d418-45bc-47e5-990b-116cf14bf948" />
-### Client workstation
+### Domain Joined in client workstation
 <img width="1024" height="768" alt="Domain-joined" src="https://github.com/user-attachments/assets/b1fdce1c-e68e-43bf-b9a7-b54656080c58" />
 
 
