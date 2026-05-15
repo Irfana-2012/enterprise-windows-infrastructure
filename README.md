@@ -1,32 +1,4 @@
 Enterprise Windows Infrastructure & Network Administration
-Enterprise Windows Infrastructure & Network Administration Lab
-Overview
-
-This project demonstrates a complete enterprise-style on-premises infrastructure environment built using:
-
-pfSense Firewall
-Windows Server 2022
-Active Directory Domain Services (AD DS)
-DNS
-DHCP
-Group Policy Management
-File & Folder Sharing
-Windows 10 Client Management
-User & Group Administration
-Network Segmentation
-LAN/WAN Configuration
-Oracle VirtualBox
-
-The lab simulates a real enterprise IT environment commonly used by:
-
-System Administrators
-IT Infrastructure Engineers
-Network Administrators
-Windows Administrators
-Cloud Support Engineers
-NOC Engineers
-Technical Support Teams
-Enterprise Architecture Diagram
 
 This project demonstrates a complete enterprise-style on-premises infrastructure environment built using:
 
