@@ -35,8 +35,8 @@ This project demonstrates a complete enterprise-style on-premises infrastructure
 Enterprise IT Infrastructure Architecture Diagram
 
 
+<img width="1536" height="1024" alt="IT infrastructure-Architecture" src="https://github.com/user-attachments/assets/47bfd8a3-f9e7-4f00-92fd-227c1361403f" />
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\IT infrastructure-Architecture.png"
 
 Technologies Used
 
@@ -66,7 +66,8 @@ Infrastructure Components
 
 Virtual Machines Used
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\virtualization.png"
+<img width="1366" height="768" alt="virtualization" src="https://github.com/user-attachments/assets/f125a070-8fed-410c-a32c-0e3733f97ddf" />
+
 
 pfSense Firewall
 
@@ -132,13 +133,14 @@ Internal enterprise network containing:
 
 •	Firewall rules
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\pfsense-LAN-WAN-config.png"
+<img width="720" height="400" alt="pfsense-LAN-WAN-config" src="https://github.com/user-attachments/assets/4431bc22-7e60-42fa-9f95-8bd872646605" />
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\firewall-rules-LAN.png"
+<img width="1024" height="768" alt="firewall-rules-LAN" src="https://github.com/user-attachments/assets/a40a6072-f04e-4b9c-a1a1-01e78b2c9389" />
 
-Client-workstation
+Client-workstation-network
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\client-workstation-network.png"
+<img width="1024" height="768" alt="client-workstation-network" src="https://github.com/user-attachments/assets/1b3bf4b8-344b-4b6b-9a6c-5bd7db69c977" />
+
 
 
 
@@ -172,11 +174,13 @@ Created:
 
 •	Security policies
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\Server-manager.png"
+<img width="1024" height="768" alt="Server-manager" src="https://github.com/user-attachments/assets/714618b5-00b1-4226-b0ee-dc0589d54149" />
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\AD-DS.png"
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\Domain-joined.png"
+<img width="1024" height="768" alt="AD-DS" src="https://github.com/user-attachments/assets/72a4d418-45bc-47e5-990b-116cf14bf948" />
+Client workstation
+<img width="1024" height="768" alt="Domain-joined" src="https://github.com/user-attachments/assets/b1fdce1c-e68e-43bf-b9a7-b54656080c58" />
+
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -192,7 +196,8 @@ Configured:
 
 •	Client name resolution
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\DNS-manager.png"
+<img width="1024" height="768" alt="DNS-manager" src="https://github.com/user-attachments/assets/aa298546-7060-44d7-aca8-d354e364eb71" />
+
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -209,8 +214,8 @@ Configured:
 •	DNS Assignment
 
 •	Lease Configuration
+<img width="1024" height="768" alt="DHCP-content" src="https://github.com/user-attachments/assets/6669f95e-75cf-45e0-9a04-8b80bd4d8494" />
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\DHCP-content.png"
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -229,16 +234,17 @@ Implemented policies for:
 •	Administrative policies
 
 •	Network policies
+<img width="1024" height="768" alt="Group-policy-HR" src="https://github.com/user-attachments/assets/fa0dd7b5-14c3-465e-a683-c074e778193e" />
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\Group-policy-HR.png"
 
 
 
 Group-policy applied on client HR workstation
+<img width="1024" height="768" alt="control-panel-group-policy" src="https://github.com/user-attachments/assets/9850c47f-e626-495d-8cb7-936d9d8fcb27" />
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\control-panel-group-policy.png"
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\group-policy-permission-denied.png"
+<img width="1024" height="768" alt="group-policy-permission-denied" src="https://github.com/user-attachments/assets/62d7649d-eb94-4051-aa12-eaf21e061f18" />
+
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -254,9 +260,11 @@ Configured:
 
 •	Department-level access permissions
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\shared-folder.png"
+<img width="1024" height="768" alt="shared-folder" src="https://github.com/user-attachments/assets/4464bab9-3d0a-4d16-827d-c8a97a6b22ad" />
 
-"C:\\Users\\irfan\\Desktop\\windows ss\\NTFS-permission.png"
+
+<img width="1024" height="768" alt="NTFS-permission" src="https://github.com/user-attachments/assets/01f43611-8d97-4704-8304-6da68d0d5615" />
+
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
