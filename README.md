@@ -1,30 +1,30 @@
-#Enterprise Windows Infrastructure & Network Administration
+# Enterprise Windows Infrastructure & Network Administration
 
 This project demonstrates a complete enterprise-style on-premises infrastructure environment built using:
 
-###•	pfSense Firewall
+### 	pfSense Firewall
 
-###•	Windows Server 2022
+### •	Windows Server 2022
 
-###•	Active Directory Domain Services (AD DS)
+### •	Active Directory Domain Services (AD DS)
 
-###•	DNS
+### •	DNS
 
-###•	DHCP
+### •	DHCP
 
-###•	Group Policy Management
+### •	Group Policy Management
 
-###•	File \& Folder Sharing
+### •	File \& Folder Sharing
 
-###•	Windows 10 Client Management
+### •	Windows 10 Client Management
 
-###•	User \& Group Administration
+### •	User and Group Administration
 
-###•	Network Segmentation
+### •	Network Segmentation
 
-###•	LAN/WAN Configuration
+### •	LAN/WAN Configuration
 
-###•	Oracle VirtualBox
+### •	Oracle VirtualBox
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
