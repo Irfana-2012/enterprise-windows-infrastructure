@@ -1,6 +1,4 @@
-Enterprise Windows Infrastructure \& Network Administration Lab
-
-Overview
+Enterprise Windows Infrastructure & Network Administration
 
 This project demonstrates a complete enterprise-style on-premises infrastructure environment built using:
 
@@ -40,25 +38,24 @@ Enterprise IT Infrastructure Architecture Diagram
 
 Technologies Used
 
-Technology	Purpose
 
-pfSense	Firewall, routing, WAN/LAN management
+pfSense -	Firewall, routing, WAN/LAN management
 
-Windows Server 2022	Domain controller \& infrastructure services
+Windows Server 2022	- Domain controller \& infrastructure services
 
-Active Directory	Centralized identity \& access management
+Active Directory -	Centralized identity \& access management
 
-DNS Server	Name resolution
+DNS Server -	Name resolution
 
-DHCP Server	Automatic IP assignment
+DHCP Server -	Automatic IP assignment
 
-Group Policy	Centralized policy management
+Group Policy -	Centralized policy management
 
-Windows 10 Client	Client workstation
+Windows 10 - Client	Client workstation
 
-File Server	Shared folders \& permissions
+File Server - Shared folders \& permissions
 
-Oracle VirtualBox	Virtualization Platform
+Oracle VirtualBox -	Virtualization Platform
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
