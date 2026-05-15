@@ -1,42 +1,40 @@
-Enterprise Windows Infrastructure & Network Administration
+#Enterprise Windows Infrastructure & Network Administration
 
 This project demonstrates a complete enterprise-style on-premises infrastructure environment built using:
 
-•	pfSense Firewall
+###•	pfSense Firewall
 
-•	Windows Server 2022
+###•	Windows Server 2022
 
-•	Active Directory Domain Services (AD DS)
+###•	Active Directory Domain Services (AD DS)
 
-•	DNS
+###•	DNS
 
-•	DHCP
+###•	DHCP
 
-•	Group Policy Management
+###•	Group Policy Management
 
-•	File \& Folder Sharing
+###•	File \& Folder Sharing
 
-•	Windows 10 Client Management
+###•	Windows 10 Client Management
 
-•	User \& Group Administration
+###•	User \& Group Administration
 
-•	Network Segmentation
+###•	Network Segmentation
 
-•	LAN/WAN Configuration
+###•	LAN/WAN Configuration
 
-•	Oracle VirtualBox
-
-•	Technical Support Teams
+###•	Oracle VirtualBox
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Enterprise IT Infrastructure Architecture Diagram
+#Enterprise IT Infrastructure Architecture Diagram
 
 
 <img width="1536" height="1024" alt="IT infrastructure-Architecture" src="https://github.com/user-attachments/assets/47bfd8a3-f9e7-4f00-92fd-227c1361403f" />
 
 
-Technologies Used
+#Technologies Used
 
 
 pfSense -	Firewall, routing, WAN/LAN management
@@ -59,14 +57,14 @@ Oracle VirtualBox -	Virtualization Platform
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Infrastructure Components
+#Infrastructure Components
 
-Virtual Machines Used
+##Virtual Machines Used
 
 <img width="1366" height="768" alt="virtualization" src="https://github.com/user-attachments/assets/f125a070-8fed-410c-a32c-0e3733f97ddf" />
 
 
-pfSense Firewall
+#pfSense Firewall
 
 •	WAN Interface Configuration
 
@@ -80,9 +78,9 @@ pfSense Firewall
 
 •	Firewall Rule Management
 
-Windows Server 2022
+#Windows Server 2022
 
-Installed Roles:
+###Installed Roles:
 
 •	Active Directory Domain Services
 
@@ -94,7 +92,7 @@ Installed Roles:
 
 •	Group Policy Management
 
-Windows 10 Client
+#Windows 10 Client
 
 •	Enterprise client management
 
@@ -110,7 +108,7 @@ Windows 10 Client
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Network Architecture
+#Network Architecture
 
 WAN Network
 
@@ -118,7 +116,7 @@ Provides internet connectivity through pfSense firewall.
 
 LAN Network
 
-Internal enterprise network containing:
+##Internal enterprise network containing:
 
 •	Domain Controller
 
@@ -134,7 +132,7 @@ Internal enterprise network containing:
 
 <img width="1024" height="768" alt="firewall-rules-LAN" src="https://github.com/user-attachments/assets/a40a6072-f04e-4b9c-a1a1-01e78b2c9389" />
 
-Client-workstation-network
+###Client-workstation-network
 
 <img width="1024" height="768" alt="client-workstation-network" src="https://github.com/user-attachments/assets/1b3bf4b8-344b-4b6b-9a6c-5bd7db69c977" />
 
@@ -143,9 +141,9 @@ Client-workstation-network
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Active Directory Configuration
+#Active Directory Configuration
 
-Domain Services
+##Domain Services
 
 Configured:
 
@@ -159,7 +157,7 @@ Configured:
 
 •	Administrative Groups
 
-User Management
+##User Management
 
 Created:
 
@@ -181,7 +179,7 @@ Client workstation
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-DNS Configuration
+#DNS Configuration
 
 Configured:
 
@@ -198,7 +196,7 @@ Configured:
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-DHCP Configuration
+#DHCP Configuration
 
 Configured:
 
@@ -216,7 +214,7 @@ Configured:
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Group Policy Management
+#Group Policy Management
 
 Implemented policies for:
 
@@ -236,7 +234,7 @@ Implemented policies for:
 
 
 
-Group-policy applied on client HR workstation
+###Group-policy applied on client HR workstation
 <img width="1024" height="768" alt="control-panel-group-policy" src="https://github.com/user-attachments/assets/9850c47f-e626-495d-8cb7-936d9d8fcb27" />
 
 
@@ -245,7 +243,7 @@ Group-policy applied on client HR workstation
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-File Server \& Shared Folders
+#File Server and Shared Folders
 
 Configured:
 
@@ -265,9 +263,9 @@ Configured:
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Features Implemented
+#Features Implemented
 
-Network Security
+##Network Security
 
 •	Firewall rules
 
@@ -277,7 +275,7 @@ Network Security
 
 •	Network isolation
 
-Identity \& Access Management
+##Identity \& Access Management
 
 •	Centralized authentication
 
@@ -287,7 +285,7 @@ Identity \& Access Management
 
 •	Access control
 
-Infrastructure Services
+##Infrastructure Services
 
 •	DHCP automation
 
@@ -297,7 +295,7 @@ Infrastructure Services
 
 •	Centralized administration
 
-Endpoint Management
+##Endpoint Management
 
 •	Windows 10 domain join
 
@@ -309,7 +307,7 @@ Endpoint Management
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Enterprise Workflow
+#Enterprise Workflow
 
 
 
@@ -345,13 +343,13 @@ Group Policies Applied
 
 &#x20;      ↓
 
-Shared Folder \& Resource Access
+Shared Folder and Resource Access
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Skills Demonstrated
+#Skills Demonstrated
 
-Windows Administration
+#Windows Administration
 
 •	Windows Server 2022 Administration
 
@@ -363,7 +361,7 @@ Windows Administration
 
 •	File Server Management
 
-Networking
+#Networking
 
 •	pfSense Firewall Configuration
 
@@ -375,7 +373,7 @@ Networking
 
 •	Routing \& Firewall Rules
 
-System Administration
+#System Administration
 
 •	Virtualization using Oracle VirtualBox
 
@@ -385,7 +383,7 @@ System Administration
 
 •	Access control implementation
 
-Enterprise IT Operations
+#Enterprise IT Operations
 
 •	Identity management
 
@@ -397,7 +395,7 @@ Enterprise IT Operations
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Challenges Solved
+#Challenges Solved
 
 •	pfSense WAN/LAN configuration
 
@@ -417,65 +415,9 @@ Challenges Solved
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-Screenshots To Add
-
-pfSense
-
-•	WAN/LAN Interface Configuration
-
-•	Firewall Rules
-
-•	Dashboard
-
-Windows Server 2022
-
-•	Active Directory Users \& Computers
-
-•	DNS Manager
-
-•	DHCP Manager
-
-•	Group Policy Management
-
-•	Shared Folder Permissions
-
-Windows 10 Client
-
-•	Domain Join
-
-•	Group Policy Applied
-
-•	Shared Folder Access
-
-•	User Login
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-
-
-Future Improvements
-
-•	VPN configuration using pfSense
-
-•	Multi-domain architecture
-
-•	Backup domain controller
-
-•	SIEM integration
-
-•	Windows Server monitoring
-
-•	WSUS deployment
-
-•	AWS Active Directory integration
-
-•	VLAN segmentation
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
 Project Status
 
-Fully Functional Enterprise Infrastructure Lab
+Fully Functional Enterprise Infrastructure 
 
 Implemented:
 
@@ -493,7 +435,7 @@ Implemented:
 
 •	File sharing infrastructure
 
-•	User \& group administration
+•	User and group administration
 
 •	Windows 10 enterprise client management
 
